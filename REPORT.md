@@ -21,9 +21,9 @@ We have to be precise and descriptive. The choice of AI model is crucial, but mo
 # Report on CoPilot Prompting Experience
 ## Student may pull examples from the JOURNAL.md to illustrate their experience, including specific interactions that were particularly helpful or challenging.
 ### Types of prompts that worked well
-When using GPT-5.4 everything went smooth. The explanations where very nice and logged everything without any trouble
+When using GPT-5.4 everything went smooth. The explanations in ask mode where very nice and it logged everything without any trouble. Even when using Auto model, agent mode worked well - it didn't do anything without my permission and it explained all its actions.
 ### Types of prompts that did not work well or failed
-Sometimes AI would hallucinate "prompt" field in journal.md, so I manually replaced it with the correct prompt
+Sometimes AI would hallucinate "prompt" field in journal.md when I asked it to update the journal, so I manually replaced it with the correct prompt
 
 # Limitations, Hallucinations and Failures
 ## In this section, students will document any instances where CoPilot provided incorrect or misleading information (hallucinations) or where it failed to provide a useful response. They will analyze why these issues occurred and how they impacted their work on the project.
