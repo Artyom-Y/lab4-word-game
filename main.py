@@ -97,7 +97,7 @@ def main() -> None:
                 break
 
             print("".join([char.upper() if char in guessed_letters else "_" for char in answer]))
-            guess = input(f"Enter your guess ({lives} lives left): ")
+            guess = input(f"Enter your guess ({lives} lives, {remaining}s left): ")
 
             try:
                 guessed_letters, lives, stats = update_game_state(
