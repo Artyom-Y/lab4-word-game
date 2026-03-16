@@ -31,3 +31,9 @@
 3. Incorrect input - If the input doesn't fit into one character format, we need to ask the user to re-enter the guess, instead of reducing the amount of lives.
 4. The prev_word shouldn't check if the word is "logical", i.e. that it's an actual word.
 5. Not resetting guessed_letters and lives at the start of new round.
+
+## Auto play - new feature
+1. In configure game we may choose to turn on "versus mode". We're gonna be competing against the computer (CPU) to guess.
+2. CPU picks a random letter (but never the same one).
+3. CPU and player take turns guessing the word.
+4. The idea is to guess more letters than CPU does. When CPU guesses the letter, we don't get points. So at the end of the round, we can calculate (length of the answer - our correct guesses). That number would be the amount of letter CPU guessed. We display the corresponding message, but it doesn't affect the after-game stats.
